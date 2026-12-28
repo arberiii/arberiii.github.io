@@ -18,18 +18,19 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Arbёr Avdullahu's website
+title: Arbër Avdullahu's website
 email: arbr.avdullahu@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  In my website you can find a variety of topics ranging from blockchain and go to aws and linux.
+  Arbër Avdullahu is a software engineer with a math background, writing about math, AI and software.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://arberiii.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  arberiii
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 
 # Exclude from processing.
 # The following items will not be processed, by default.

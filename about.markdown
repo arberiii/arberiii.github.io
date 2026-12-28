@@ -4,4 +4,4 @@ title: About
 permalink: /about/
 ---
 
-To fill in
+I'm Arbër Avdullahu, a software engineer with a math background.
