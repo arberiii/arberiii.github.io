@@ -8,7 +8,9 @@ description: "What AI did to the problem-solving magazine I loved in high school
 <style>
 .mr-formula { text-align: center; font-family: Georgia, "Times New Roman", serif; font-size: 1.15em; }
 .mr-chart { margin: 30px 0; }
-.mr-chart img { display: block; width: 100%; height: auto; }
+.mr-chart img, .mr-chart svg { display: block; width: 100%; height: auto; }
+.mr-tip { position: fixed; z-index: 10; padding: 6px 10px; border-radius: 4px; background: #111; color: #fff; font-size: 13px; line-height: 1.4; pointer-events: none; max-width: calc(100vw - 36px); }
+.mr-tip strong { display: block; }
 .mr-chart figcaption { margin-top: 10px; color: #666; font-size: 14px; line-height: 1.45; }
 </style>
 
@@ -125,6 +127,8 @@ I think there was some grace in not having the answer. It helped my brain learn 
 Maybe solving these problems by hand is not what the young generation needs, and being able to prompt the models is enough. I definitely see solving math as an art, but I'm not sure that is a valid case for it.
 
 Still, I think the days of thinking are there for a young reader today. The difference is that the magazine used to give them to you, and now you have to choose them. So if you are in high school, download the current issue and pick one problem. Leave the model closed and take the problem with you to football and to geography class. If after a week you still have nothing, keep going. The solutions will come out with the next issue, within about two months.
+
+<script src="/assets/math-reflections/charts.js" defer></script>
 
 [^1]: Claude counted the solvers from the magazine's solution files, and helped me draft this post from my own notes.
 [^2]: Claude sorted the geometry solutions by method.
