@@ -51,3 +51,10 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Keep the Google Search Console verification file out of the sitemap
+defaults:
+  - scope:
+      path: "google1d306127adbe93a5.html"
+    values:
+      sitemap: false
